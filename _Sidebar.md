@@ -1,0 +1,5 @@
+* [Home](https://github.com/mohammadul/meshlib/wiki/Meshlib)
+* [Preface](https://github.com/mohammadul/meshlib/wiki/Preface)
+* Content
+    *  [How to open a mesh file?](https://github.com/mohammadul/meshlib/wiki/How-to-open-a-mesh-file%3F)
+    *  [How to compute vertex normals?](https://github.com/mohammadul/meshlib/wiki/How-to-compute-vertex-normals%3F)
