@@ -1,7 +1,6 @@
 ### Create an ellipsoid mesh and draw in an OpenGL context.
 
     #include <meshlib.h>
-    #include <inttypes.h>
     #include <GL/glut.h>
 
     MESH m;
