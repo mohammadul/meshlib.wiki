@@ -1,4 +1,4 @@
-How to compute vertex normals?
+### Open a mesh file, compute the vertex normals and save in another mesh file.
 
     #include <meshlib.h>
     #include <inttypes.h>
