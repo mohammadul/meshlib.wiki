@@ -1,4 +1,4 @@
-### Create an ellipsoid mesh and draw in an OpenGL context?
+### Create an ellipsoid mesh and draw in an OpenGL context.
 
     #include <meshlib.h>
     #include <inttypes.h>
