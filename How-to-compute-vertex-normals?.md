@@ -1,7 +1,6 @@
 ### Open a mesh file, compute the vertex normals and save in another mesh file.
 
     #include <meshlib.h>
-    #include <inttypes.h>
 
     int main(int argc, char* argv[])
     {
