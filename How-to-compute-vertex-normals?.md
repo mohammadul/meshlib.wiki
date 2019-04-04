@@ -1,4 +1,4 @@
-### Open a mesh file, compute the vertex normals and save in another mesh file.
+### Open a mesh file, compute the vertex normals and save it in another mesh file.
 
     #include <meshlib.h>
 
