@@ -5,7 +5,7 @@
 
     MESH m;
 
-    void initGL()
+    void initgl()
     {
         glClearColor(0.0f, 0.0f, 0.0f, 1.0f);
         glClearDepth(1.0f);
@@ -38,7 +38,7 @@
     {
         mesh_vector3 sz = {1.0, 1.0, 1.0}, pos = {0.0, 0.0, -1.5};
         m = mesh_create_mesh_new_ellipsoid(&sz, &pos);
-        char title[] = "Mesh Display";
+        const char title[] = "Mesh Display";
 
         glutInit(&argc, argv);
         glutInitDisplayMode(GLUT_DOUBLE);
@@ -46,7 +46,7 @@
         glutCreateWindow(title);
         glutDisplayFunc(display);
         glutReshapeFunc(reshape);
-        initGL();
+        initgl();
         glutMainLoop();
 
         mesh_free_mesh(m);
